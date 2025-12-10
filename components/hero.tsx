@@ -11,11 +11,16 @@ export default function Hero() {
   const [isVisible, setIsVisible] = useState(false)
 
   useEffect(() => {
-    setIsVisible(true)
+    const id = requestAnimationFrame(() => {
+      setIsVisible(true)
+    })
+
+    return () => cancelAnimationFrame(id)
   }, [])
 
   return (
     <section id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+      
       {/* Animated background grid */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#2a2a2a_1px,transparent_1px),linear-gradient(to_bottom,#2a2a2a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_50%,#000_70%,transparent_110%)] opacity-20" />
 
@@ -47,17 +52,17 @@ export default function Hero() {
 
           <div className="mb-6 space-y-2">
             <p className="text-xl md:text-2xl text-muted-foreground font-mono">
-              Ingeniero de Sistemas <span className="text-primary">|</span> Full Stack Developer{" "}
+              Ingeniero de Sistemas <span className="text-primary">|</span> Full Stack Developer 
               <span className="text-accent">|</span> CTO
             </p>
           </div>
 
           <div className="mb-8">
             <p className="text-2xl md:text-3xl font-bold text-balance">
-              <span className="text-primary">"</span>Code is my weapon.
+              <span className="text-primary">&quot;</span>Code is my weapon.
               <br />
               Systems are my playground.
-              <span className="text-accent">"</span>
+              <span className="text-accent">&quot;</span>
             </p>
           </div>
 

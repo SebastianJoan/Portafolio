@@ -98,7 +98,7 @@ export default function Interests() {
           </div>
 
           <p className="text-center text-muted-foreground mt-12 text-lg italic text-balance">
-            "En el cruce entre la tecnología y la cultura geek, encuentro mi inspiración."
+            &quot;En el cruce entre la tecnología y la cultura geek, encuentro mi inspiración.&quot;
           </p>
         </div>
       </div>
